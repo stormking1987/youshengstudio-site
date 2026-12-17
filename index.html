@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yousheng Studio | 友盛工作室</title>
+  <meta name="description" content="Yousheng Studio — An engineering studio with nearly a decade of experience building focused mobile apps for Western and global markets." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .dark-grid {
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-[#0e0e0d] text-stone-100 antialiased selection:bg-amber-200 selection:text-stone-950">
+  <!-- Top Hero Wrapper -->
+  <div class="relative overflow-hidden border-b border-stone-800/90 dark-grid">
+    <div class="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[280px] rounded-full bg-amber-500/10 blur-3xl"></div>
+
+    <!-- Header -->
+    <header class="relative z-10 max-w-5xl mx-auto px-6 sm:px-8 h-16 flex items-center justify-between gap-4 border-b border-stone-800/60">
+      <a href="#top" class="flex items-center gap-2.5 text-base font-semibold tracking-tight text-stone-100 shrink-0">
+        <span class="inline-flex h-7 w-7 items-center justify-center rounded-md bg-stone-100 text-xs font-bold text-stone-950">
+          YS
+        </span>
+        <span data-i18n="brand">Yousheng Studio</span>
+      </a>
+
+      <div class="flex items-center gap-5 sm:gap-7 text-sm text-stone-300">
+        <nav class="hidden sm:flex items-center gap-6">
+          <a href="#about" class="hover:text-white transition-colors" data-i18n="nav_about">About</a>
+          <a href="#approach" class="hover:text-white transition-colors" data-i18n="nav_approach">Approach</a>
+          <a href="#contact" class="hover:text-white transition-colors" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <button
+          id="langToggle"
+          type="button"
+          class="px-3 py-1.5 rounded-md border border-stone-700 bg-stone-900 text-xs font-medium text-stone-100 hover:border-stone-500 hover:bg-stone-800 transition-colors cursor-pointer"
+        >
+          中文 / EN
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="top" class="relative z-10 max-w-5xl mx-auto px-6 sm:px-8 pt-8 pb-12 sm:pt-10 sm:pb-14">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-stone-700/80 bg-stone-900/80 text-xs sm:text-sm text-stone-200 mb-5">
+        <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+        <span data-i18n="hero_badge">Yousheng (Guangzhou) Tech Co., Ltd.</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-semibold tracking-tight text-stone-50 leading-[1.15] max-w-4xl" data-i18n="hero_title">
+        专注实用移动应用的工程工作室
+      </h1>
+
+      <p class="mt-5 text-base sm:text-xl text-stone-300 leading-relaxed max-w-3xl" data-i18n="hero_desc">
+        依托近十年的行业与技术积累，友盛工作室持续研发面向欧美及海外市场的移动应用，注重清晰体验、稳健交付与长期可用。
+      </p>
+    </section>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-6 sm:px-8">
+    <!-- Positioning & Strengths -->
+    <section id="about" class="py-12 sm:py-14 border-b border-stone-800/80">
+      <div class="mb-7">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-stone-50" data-i18n="about_heading">
+          团队定位与技术实力
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-stone-400 max-w-2xl" data-i18n="about_sub">
+          核心成员经验扎实，长期聚焦海外实用型移动应用开发。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="rounded-2xl border border-stone-800 bg-[#151514] p-7 transition-colors hover:border-stone-600/80">
+          <div class="flex items-start justify-between gap-4 mb-5">
+            <span class="text-3xl sm:text-4xl font-semibold font-mono tracking-tight text-amber-300/85 leading-none">01</span>
+            <span class="px-2.5 py-1 rounded-md border border-stone-700/80 bg-stone-900 text-xs text-stone-300" data-i18n="s1_tag">技术实力</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold text-stone-50" data-i18n="s1_title">近十年沉淀与高学历核心团队</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-stone-300 leading-relaxed" data-i18n="s1_desc">
+            团队拥有近十年的技术与项目经验积累，核心成员具备扎实的高等教育背景与丰富的实战交付经验，能够稳妥应对复杂业务与工程细节。
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-stone-800 bg-[#151514] p-7 transition-colors hover:border-stone-600/80">
+          <div class="flex items-start justify-between gap-4 mb-5">
+            <span class="text-3xl sm:text-4xl font-semibold font-mono tracking-tight text-amber-300/85 leading-none">02</span>
+            <span class="px-2.5 py-1 rounded-md border border-stone-700/80 bg-stone-900 text-xs text-stone-300" data-i18n="s2_tag">市场定位</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold text-stone-50" data-i18n="s2_title">专注欧美与海外市场服务</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-stone-300 leading-relaxed" data-i18n="s2_desc">
+            围绕欧美及海外用户的日常使用习惯、平台规范与合规要求开发移动应用，注重本地化体验与跨区域适配。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Style & Collaboration -->
+    <section id="approach" class="py-12 sm:py-14 border-b border-stone-800/80">
+      <div class="mb-7">
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-stone-50" data-i18n="approach_heading">
+          产品风格与合作方式
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-stone-400 max-w-2xl" data-i18n="approach_sub">
+          保持干净克制的产品观，以直接、透明、务实的方式推进沟通与协作。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="rounded-2xl border border-stone-800 bg-[#151514] p-7 transition-colors hover:border-stone-600/80">
+          <div class="flex items-start justify-between gap-4 mb-5">
+            <span class="text-3xl sm:text-4xl font-semibold font-mono tracking-tight text-amber-300/85 leading-none">03</span>
+            <span class="px-2.5 py-1 rounded-md border border-stone-700/80 bg-stone-900 text-xs text-stone-300" data-i18n="s3_tag">产品风格</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold text-stone-50" data-i18n="s3_title">干净、克制的移动应用体验</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-stone-300 leading-relaxed" data-i18n="s3_desc">
+            注重流畅响应、清晰层级与克制交互，减少非必要数据收集与多余干扰，让移动应用在日常使用中直接、顺手、可靠。
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-stone-800 bg-[#151514] p-7 transition-colors hover:border-stone-600/80">
+          <div class="flex items-start justify-between gap-4 mb-5">
+            <span class="text-3xl sm:text-4xl font-semibold font-mono tracking-tight text-amber-300/85 leading-none">04</span>
+            <span class="px-2.5 py-1 rounded-md border border-stone-700/80 bg-stone-900 text-xs text-stone-300" data-i18n="s4_tag">合作交流</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-semibold text-stone-50" data-i18n="s4_title">坦诚务实的沟通与合作</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-stone-300 leading-relaxed" data-i18n="s4_desc">
+            无论是平台审核核验、合规沟通，还是产品与渠道合作，我们都坚持直接、透明与务实，重视清晰边界与长期信任。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Card -->
+    <section id="contact" class="py-12 sm:py-14">
+      <div class="rounded-2xl border border-stone-700/80 bg-gradient-to-br from-[#181816] to-[#121211] p-7 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="max-w-xl">
+          <h2 class="text-2xl font-semibold tracking-tight text-stone-50 mb-2" data-i18n="contact_heading">
+            审核核验、支持与合作
+          </h2>
+          <p class="text-sm sm:text-base text-stone-300 leading-relaxed" data-i18n="contact_desc">
+            平台审核联系、用户支持或业务合作事宜，欢迎直接发送邮件至友盛工作室。
+          </p>
+        </div>
+        <a
+          href="mailto:support@youshengstudio.com"
+          class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-stone-100 text-stone-950 text-sm sm:text-base font-medium hover:bg-white transition-colors shrink-0"
+        >
+          support@youshengstudio.com
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-800/90 bg-[#0e0e0d]">
+    <div class="max-w-5xl mx-auto px-6 sm:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm text-stone-400">
+      <div>© <span id="year"></span> Yousheng (Guangzhou) Tech Co., Ltd. · youshengstudio.com</div>
+      <div class="flex items-center gap-6">
+        <button type="button" data-modal="privacy" class="hover:text-stone-100 underline underline-offset-4 cursor-pointer" data-i18n="privacy_link">
+          隐私政策
+        </button>
+        <button type="button" data-modal="terms" class="hover:text-stone-100 underline underline-offset-4 cursor-pointer" data-i18n="terms_link">
+          服务条款
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Legal Modal -->
+  <div id="legalModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-[2px] px-4">
+    <div class="bg-[#181817] border border-stone-700 rounded-xl max-w-lg w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-stone-800">
+        <h3 id="modalTitle" class="text-lg font-semibold text-stone-100"></h3>
+        <button id="closeModal" type="button" class="text-sm text-stone-400 hover:text-stone-100 cursor-pointer">✕</button>
+      </div>
+      <div id="modalBody" class="mt-4 text-sm text-stone-300 leading-relaxed space-y-3 max-h-80 overflow-y-auto"></div>
+      <div class="mt-6 flex justify-end">
+        <button id="okModal" type="button" class="px-4 py-1.5 text-sm rounded-lg bg-stone-100 text-stone-950 font-medium hover:bg-white cursor-pointer" data-i18n="modal_close">
+          关闭
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const translations = {
+      zh: {
+        langAttr: "zh-CN",
+        brand: "友盛工作室 · Yousheng Studio",
+        nav_about: "关于我们",
+        nav_approach: "风格与合作",
+        nav_contact: "联系",
+        hero_badge: "友盛（广州）技术有限公司 · Yousheng (Guangzhou) Tech Co., Ltd.",
+        hero_title: "专注实用移动应用的工程工作室",
+        hero_desc: "依托近十年的行业与技术积累，友盛工作室持续研发面向欧美及海外市场的移动应用，注重清晰体验、稳健交付与长期可用。",
+        about_heading: "团队定位与技术实力",
+        about_sub: "核心成员经验扎实，长期聚焦海外实用型移动应用开发。",
+        s1_tag: "技术实力",
+        s1_title: "近十年沉淀与高学历核心团队",
+        s1_desc: "团队拥有近十年的技术与项目经验积累，核心成员具备扎实的高等教育背景与丰富的实战交付经验，能够稳妥应对复杂业务与工程细节。",
+        s2_tag: "市场定位",
+        s2_title: "专注欧美与海外市场服务",
+        s2_desc: "围绕欧美及海外用户的日常使用习惯、平台规范与合规要求开发移动应用，注重本地化体验与跨区域适配。",
+        approach_heading: "产品风格与合作方式",
+        approach_sub: "保持干净克制的产品观，以直接、透明、务实的方式推进沟通与协作。",
+        s3_tag: "产品风格",
+        s3_title: "干净、克制的移动应用体验",
+        s3_desc: "注重流畅响应、清晰层级与克制交互，减少非必要数据收集与多余干扰，让移动应用在日常使用中直接、顺手、可靠。",
+        s4_tag: "合作交流",
+        s4_title: "坦诚务实的沟通与合作",
+        s4_desc: "无论是平台审核核验、合规沟通，还是产品与渠道合作，我们都坚持直接、透明与务实，重视清晰边界与长期信任。",
+        contact_heading: "审核核验、支持与合作",
+        contact_desc: "平台审核联系、用户支持或业务合作事宜，欢迎直接发送邮件至友盛工作室。",
+        privacy_link: "隐私政策",
+        terms_link: "服务条款",
+        modal_close: "关闭",
+        privacy_title: "隐私政策",
+        privacy_html: `
+          <p>友盛（广州）技术有限公司（以下简称“友盛工作室”或“我们”）坚持克制、极简的数据处理原则，重视并保护访问者的隐私。</p>
+          <p>本工作室官网不收集非必要的个人信息；当你通过邮件与我们联系时，相关内容仅用于回复你的咨询或处理支持与核验事宜。</p>
+          <p>联系邮箱：<a href="mailto:support@youshengstudio.com" class="underline text-stone-100">support@youshengstudio.com</a></p>
+        `,
+        terms_title: "服务条款",
+        terms_html: `
+          <p>本网站由友盛（广州）技术有限公司提供，用于展示友盛工作室的基本定位、团队经验、合作方式及联系渠道。</p>
+          <p>网站信息按“现状”提供，不作任何明示或暗示的担保；具体移动应用产品（如有）以对应应用说明及应用商店规则为准。</p>
+          <p>联系邮箱：<a href="mailto:support@youshengstudio.com" class="underline text-stone-100">support@youshengstudio.com</a></p>
+        `
+      },
+      en: {
+        langAttr: "en",
+        brand: "Yousheng Studio",
+        nav_about: "About",
+        nav_approach: "Approach",
+        nav_contact: "Contact",
+        hero_badge: "Yousheng (Guangzhou) Tech Co., Ltd.",
+        hero_title: "An engineering studio for focused mobile apps",
+        hero_desc: "Backed by nearly a decade of technical and project experience, Yousheng Studio builds dependable mobile apps for Western and global markets with clarity and steady execution.",
+        about_heading: "Positioning & Engineering Strengths",
+        about_sub: "A seasoned core team focused on building reliable mobile apps for international users.",
+        s1_tag: "Engineering",
+        s1_title: "Nearly a Decade of Foundation & Strong Core Team",
+        s1_desc: "With nearly ten years of technical and project experience, our core team brings strong academic backgrounds and practical delivery expertise across complex requirements.",
+        s2_tag: "Market",
+        s2_title: "Focused on Western & Global Markets",
+        s2_desc: "We build mobile apps aligned with European and North American user habits, platform conventions, and compliance expectations.",
+        approach_heading: "Product Style & Collaboration",
+        approach_sub: "Clean, restrained product craft paired with direct, practical communication.",
+        s3_tag: "Product Craft",
+        s3_title: "Clean, Restrained Mobile App Experience",
+        s3_desc: "We emphasize responsive performance, clear hierarchy, restrained interfaces, and minimal data collection so everyday workflows stay direct and dependable.",
+        s4_tag: "Cooperation",
+        s4_title: "Direct & Practical Partnership",
+        s4_desc: "For platform reviews, compliance checks, or product and channel cooperation, we communicate transparently and value clear scope and long-term trust.",
+        contact_heading: "Review, Support & Cooperation",
+        contact_desc: "For platform verification, user support, or partnership inquiries, reach Yousheng Studio directly by email.",
+        privacy_link: "Privacy Policy",
+        terms_link: "Terms of Service",
+        modal_close: "Close",
+        privacy_title: "Privacy Policy",
+        privacy_html: `
+          <p>Yousheng (Guangzhou) Tech Co., Ltd. ("Yousheng Studio") respects privacy and follows a restrained, minimal approach to user data.</p>
+          <p>This studio website does not collect non-essential personal information. When you contact us by email, your message is used solely to reply or assist with your inquiry.</p>
+          <p>Contact: <a href="mailto:support@youshengstudio.com" class="underline text-stone-100">support@youshengstudio.com</a></p>
+        `,
+        terms_title: "Terms of Service",
+        terms_html: `
+          <p>This website is operated by Yousheng (Guangzhou) Tech Co., Ltd. to present Yousheng Studio's overview, engineering approach, and contact details.</p>
+          <p>Content is provided on an "as is" basis without warranties of any kind. Individual mobile applications, when available, are subject to their own terms and app store guidelines.</p>
+          <p>Contact: <a href="mailto:support@youshengstudio.com" class="underline text-stone-100">support@youshengstudio.com</a></p>
+        `
+      }
+    };
+
+    let currentLang = "zh";
+    const langToggle = document.getElementById("langToggle");
+    const modal = document.getElementById("legalModal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalBody = document.getElementById("modalBody");
+    const closeModalBtn = document.getElementById("closeModal");
+    const okModalBtn = document.getElementById("okModal");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function applyLang(lang) {
+      currentLang = lang === "en" ? "en" : "zh";
+      const dict = translations[currentLang];
+      document.documentElement.lang = dict.langAttr;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+    }
+
+    langToggle.addEventListener("click", () => {
+      applyLang(currentLang === "zh" ? "en" : "zh");
+    });
+
+    function openLegalModal(type) {
+      const dict = translations[currentLang];
+      modalTitle.textContent = type === "privacy" ? dict.privacy_title : dict.terms_title;
+      modalBody.innerHTML = type === "privacy" ? dict.privacy_html : dict.terms_html;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function hideLegalModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    document.querySelectorAll("[data-modal]").forEach((btn) => {
+      btn.addEventListener("click", () => openLegalModal(btn.getAttribute("data-modal")));
+    });
+    closeModalBtn.addEventListener("click", hideLegalModal);
+    okModalBtn.addEventListener("click", hideLegalModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) hideLegalModal();
+    });
+
+    applyLang("zh");
+  </script>
+</body>
+</html>
